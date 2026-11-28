@@ -1,10 +1,10 @@
-<div align="center">
+﻿<div align="center">
 
-# Hi, I'm Mahmoud 👋
+# Hi, I'm Mahmoud ðŸ‘‹
 
 **Full-Stack Web & Flutter Mobile Platform Engineer**
 
-*Building end-to-end connected digital platforms — from bilingual Next.js storefronts & enterprise Admin CMS portals to NestJS / Django REST APIs and production Flutter mobile apps.*
+*Building end-to-end connected digital platforms â€” from bilingual Next.js storefronts & enterprise Admin CMS portals to NestJS / Django REST APIs and production Flutter mobile apps.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-zxrelking-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zxrelking)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
@@ -17,19 +17,20 @@
 
 ---
 
-### 🚀 Featured Platforms
+### ðŸš€ Featured Platforms
 
 | Project | Type | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| [**BlackPoint Security**](https://github.com/zxrelking/blackpoint-security) | Full-Stack E-Commerce + 17-Module CMS | `Next.js 16` · `NestJS 10` · `Prisma 7` · `MySQL` · `Redis` · `Meilisearch` | Bilingual Arabic RTL/English LTR storefront ([Live](https://blackpointsec.com/ar)), 17-module Admin Control Center, interactive showroom hotspots, SEO console, WhatsApp order fulfillment |
-| [**Doctorac (دكتوراك)**](https://github.com/zxrelking/doctorac) | Cross-Platform Mobile App | `Flutter 3` · `Riverpod` · `Supabase` · `OSM + OSRM` | 20-screen Arabic RTL healthcare platform, live GPS map & routing across Egypt's 27 governorates, RLS database & published Android APK (`v1.0.0`) |
-| [**Tawla**](https://github.com/zxrelking/Tawla) | Restaurant Operating System & POS | `Django REST` · `Channels` · `TypeScript` · `PostgreSQL` · `Docker` | Real-time kitchen/table operations, multi-role restaurant POS & containerized full-stack architecture |
-| [**Adaptive Learning Platform**](https://github.com/zxrelking/adaptive-learning-platform) | AI-Powered EdTech Platform | `Next.js` · `Django REST` · `Knowledge Graph` · `Docker` | Multi-portal adaptive learning system (Student, Instructor & Advisor) with live demo ([Notch](https://notch-demo.vercel.app)) |
-| [**Nilo**](https://github.com/zxrelking/Nilo) | Modern Web Platform | `Next.js` · `TypeScript` · `Tailwind CSS` | Production-deployed web experience ([Live](https://nilo-website-six.vercel.app)) |
+| [**Daryx (داريكس)**](https://github.com/zxrelking/daryx) | PropTech Marketplace, Broker CRM & Flutter App | `Next.js` · `Flutter 3` · `Supabase` · `Leaflet` · `TypeScript` | Bilingual AR/EN luxury real estate portal ([Live](https://quick-opal-qkxri5p.tmp.now/en)), Executive Broker CRM Kanban, Market Intelligence, 100% RLS & Android APK (`v1.0.0`) |
+| [**BlackPoint Security**](https://github.com/zxrelking/blackpoint-security) | Full-Stack E-Commerce + 17-Module CMS | `Next.js 16` Â· `NestJS 10` Â· `Prisma 7` Â· `MySQL` Â· `Redis` Â· `Meilisearch` | Bilingual Arabic RTL/English LTR storefront ([Live](https://blackpointsec.com/ar)), 17-module Admin Control Center, interactive showroom hotspots, SEO console, WhatsApp order fulfillment |
+| [**Doctorac (Ø¯ÙƒØªÙˆØ±Ø§Ùƒ)**](https://github.com/zxrelking/doctorac) | Cross-Platform Mobile App | `Flutter 3` Â· `Riverpod` Â· `Supabase` Â· `OSM + OSRM` | 20-screen Arabic RTL healthcare platform, live GPS map & routing across Egypt's 27 governorates, RLS database & published Android APK (`v1.0.0`) |
+| [**Tawla**](https://github.com/zxrelking/Tawla) | Restaurant Operating System & POS | `Django REST` Â· `Channels` Â· `TypeScript` Â· `PostgreSQL` Â· `Docker` | Real-time kitchen/table operations, multi-role restaurant POS & containerized full-stack architecture |
+| [**Adaptive Learning Platform**](https://github.com/zxrelking/adaptive-learning-platform) | AI-Powered EdTech Platform | `Next.js` Â· `Django REST` Â· `Knowledge Graph` Â· `Docker` | Multi-portal adaptive learning system (Student, Instructor & Advisor) with live demo ([Notch](https://notch-demo.vercel.app)) |
+| [**Nilo**](https://github.com/zxrelking/Nilo) | Modern Web Platform | `Next.js` Â· `TypeScript` Â· `Tailwind CSS` | Production-deployed web experience ([Live](https://nilo-website-six.vercel.app)) |
 
 ---
 
-### 🛠️ Tech Stack & Capabilities
+### ðŸ› ï¸ Tech Stack & Capabilities
 
 - **Frontend & Web:** Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, Bilingual RTL/LTR Systems, SEO & Structured Data (JSON-LD, Dynamic Sitemaps)
 - **Mobile Engineering:** Flutter, Dart 3, Riverpod, Clean Feature-First Architecture, Live GPS & OpenStreetMap / OSRM Navigation
@@ -41,3 +42,4 @@
 <div align="center">
   <sub>Always building complete, connected platforms from database schema to production deployment.</sub>
 </div>
+
