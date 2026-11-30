@@ -21,7 +21,7 @@
 
 | Project | Type | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| [**Daryx (داريكس)**](https://github.com/mahmoudzxr/daryx) | PropTech Marketplace, Broker CRM & Flutter App | Next.js · Flutter 3 · Supabase · Leaflet · TypeScript | Bilingual AR/EN luxury real estate portal ([Live](https://quick-opal-qkxri5p.tmp.now/en)), Executive Broker CRM Kanban, Market Intelligence, 100% RLS & Android APK (1.0.0) |
+| [**Daryx (داريكس)**](https://github.com/mahmoudzxr/daryx) | PropTech Marketplace, Broker CRM & Flutter App | Next.js · Flutter 3 · Supabase · Leaflet · TypeScript | Bilingual AR/EN luxury real estate portal ([Live](https://express-silver-kby2f1t.tmp.now/en)), Executive Broker CRM Kanban, Market Intelligence, 100% RLS & Android APK (1.0.0) |
 | [**BlackPoint Security**](https://github.com/mahmoudzxr/blackpoint-security) | Full-Stack E-Commerce + 17-Module CMS | `Next.js 16` · `NestJS 10` · `Prisma 7` · `MySQL` · `Redis` · `Meilisearch` | Bilingual Arabic RTL/English LTR storefront ([Live](https://blackpointsec.com/ar)), 17-module Admin Control Center, interactive showroom hotspots, SEO console, WhatsApp order fulfillment |
 | [**Doctorac (دكتوراك)**](https://github.com/mahmoudzxr/doctorac) | Cross-Platform Mobile App | `Flutter 3` · `Riverpod` · `Supabase` · `OSM + OSRM` | 20-screen Arabic RTL healthcare platform, live GPS map & routing across Egypt's 27 governorates, RLS database & published Android APK (`v1.0.0`) |
 | [**Tawla**](https://github.com/mahmoudzxr/Tawla) | Restaurant Operating System & POS | `Django REST` · `Channels` · `TypeScript` · `PostgreSQL` · `Docker` | Real-time kitchen/table operations, multi-role restaurant POS & containerized full-stack architecture |
